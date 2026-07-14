@@ -1,0 +1,17 @@
+Job Title: AI/ML Intern
+
+Company: ABC Technologies
+
+Requirements:
+- Good knowledge of Python.
+- Basic understanding of Machine Learning.
+- Knowledge of Generative AI and Large Language Models.
+- Familiarity with Git and GitHub.
+- Good communication and problem-solving skills.
+- Ability to work in a team.
+
+Responsibilities:
+- Build AI-powered applications.
+- Assist in developing and testing machine learning models.
+- Create APIs using FastAPI.
+- Collaborate with the development team.

@@ -1,0 +1,25 @@
+Name: Komal Sinha
+
+Education:
+BCA (2024-2027)
+Mangalmay Institute of Management and Technology
+
+Skills:
+C
+C++
+Python
+Java
+HTML
+CSS
+Generative AI
+Prompt Engineering
+Machine Learning
+
+Projects:
+AI Resume Builder using CrewAI
+Student Management System using Java
+Personal Portfolio Website
+
+Certifications:
+Machine Learning with Python - IIT Kanpur
+Agnirva AI Internship
